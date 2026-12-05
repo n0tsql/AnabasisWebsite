@@ -642,8 +642,7 @@ p {
         border-radius: 10px
     }
     .section 1 p {
-        padding-left: 0
-        
+        padding-left: 2.5rem
     }
     p {
         max-width: 100%
