@@ -639,6 +639,9 @@ p {
 
 /* Responsive */
 @media (max-width: 768px) {
+    p {
+        max-width: 75%
+    }
     .content-wrapper, .content-wrapper.right {
         margin-left: 0;
         margin-right: 0;
