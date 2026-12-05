@@ -639,9 +639,14 @@ p {
     }
     .text-image img {
         border: 2px solid #A81330;
+        border-radius: 10px
+    }
+    .section 1 p {
+        padding-left: 0
+        
     }
     p {
-        max-width: 75%
+        max-width: 100%
     }
     .content-wrapper, .content-wrapper.right {
         margin-left: 0;
