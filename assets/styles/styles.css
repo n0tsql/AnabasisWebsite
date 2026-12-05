@@ -6,6 +6,19 @@
     padding: 0;
 }
 
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Mobile layout */
+@media (max-width: 768px) {
+    .hero {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+}
+
 x-logo {
     transition: fill 0.25s ease-in-out;
 }
@@ -611,7 +624,7 @@ div[style*="dos.zone"] {
 
 h1 {
     font-family: "Cinzel", serif;
-    font-size: clamp(2.2rem, 6vw, 3.5rem);
+    font-size: clamp(2rem, 5vw, 5rem);
     color: #A81330;
     margin-bottom: 2rem;
     letter-spacing: 4px;
