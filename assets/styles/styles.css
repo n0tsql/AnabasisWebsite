@@ -11,8 +11,6 @@ img {
     height: auto;
 }
 
-
-
 x-logo {
     transition: fill 0.25s ease-in-out;
 }
@@ -633,10 +631,6 @@ p {
 
 /* Responsive */
 @media (max-width: 768px) {
-    .hero {
-        grid-template-columns: 1fr;
-        gap: 20px;
-    }
     .text-image img {
         border: 2px solid #A81330;
         border-radius: 10px
